@@ -614,6 +614,7 @@
     "26330b2c08b914af95b9fcf4": "supercasa:2308393",
     "263f5154d9c62a7931753e8d": "supercasa:2363945",
     "2648dfdb3545e2a16136771a": "custojusto:45568080",
+    "265137e132a68f8bfc0041d9": "custojusto:44976252",
     "266186ee1b5937287ec884cd": "supercasa:1854576",
     "268236dcdc8f41899e152793": "supercasa:2311259",
     "2689f37649bf5dfd48f1f297": "custojusto:45184845",
@@ -1279,6 +1280,7 @@
     "4f94aacafaf4cd3e86536024": "imovirtual:moradia-t2-para-arrendamento-ID1jms2",
     "4fa0fa83d7d3c8e78e95ae23": "supercasa:1912924",
     "4fb5dbaee8101bb10ee35cf3": "supercasa:2297887",
+    "4fbec9bd2ffb15cdf7bd5c84": "custojusto:45020945",
     "4ffad2e0149dc6f47b6cf8ab": "imovirtual:t2-pacos-de-ferreira-ID1iOiQ",
     "508725905fa0648547f94c44": "supercasa:2356704",
     "5091bd961a296805092f9dac": "imovirtual:arrenda-estudio-t1-ID1jcCx",
@@ -3988,6 +3990,7 @@
     "fc12503d764b88b3ffb4bafd": "imovirtual:t2-com-varanda-terraco-e-garagem-em-gaia-ID1jdM5",
     "fc1d0d2cbcf0edc0edaad48a": "imovirtual:estudio-novo-c-varanda-e-garagem-ocean-living-madalena-v-n-gaia-ID1iV8w",
     "fc1e7e768977ed37bf2dcc03": "imovirtual:studio-classic-student-residence-in-porto-ID1jmjS",
+    "fc2e4e07d66f1a0f9fa05a4a": "custojusto:44538123",
     "fc3a75e2ea19f8619ee1d14d": "imovirtual:casa-terrea-em-lavra-ID1jdAq",
     "fc3d3d5f0f0403c9931d67bf": "imovirtual:arrenda-se-t3-junto-el-corte-ingles-gaia-ID1iMK2",
     "fc48205973be6faa2d882834": "imovirtual:apartamento-t3-centro-de-felgueiras-recuado-ID1j72c",
@@ -10318,6 +10321,64 @@
       "title": "Moradia T5 com espaço comercial em Campo, Valongo",
       "typology": "T5",
       "url": "https://www.custojusto.pt/porto/imobiliario/moradias/moradia-t5-com-espaco-comercia-44515783"
+    },
+    "custojusto:44538123": {
+      "area_m2": 300.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": true,
+      "fingerprint": "fc2e4e07d66f1a0f9fa05a4a",
+      "first_seen": "2026-12-20T04:51:08+00:00",
+      "first_seen_at": null,
+      "floor": 0,
+      "image_url": "https://prod-images.custojusto.pt/play/1650788525-casa-villa-t6-em-gondifelos-cavaloes-e-outiz-de-300-m.jpg",
+      "last_change": "2026-12-20T04:51:08+00:00",
+      "last_seen": "2026-12-20T04:51:08+00:00",
+      "latitude": 41.42014390949271,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Famalicão",
+      "longitude": -8.588702201226578,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 1100000.0,
+      "price_history": [
+        {
+          "at": "2026-12-20T04:51:08+00:00",
+          "price": 1100000.0
+        }
+      ],
+      "price_per_m2": 3666.67,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "44538123",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Casa / Villa T6 em Gondifelos, Cavalões e Outiz de 300 m2",
+      "typology": "T6",
+      "url": "https://www.custojusto.pt/braga/imobiliario/moradias/casa-villa-t6-em-gondifelos--44538123"
     },
     "custojusto:44587123": {
       "area_m2": 21.0,
@@ -16843,6 +16904,64 @@
       "typology": "T4",
       "url": "https://www.custojusto.pt/porto/imobiliario/moradias/moradia-geminada-t4-em-penafie-44974619"
     },
+    "custojusto:44976252": {
+      "area_m2": 92.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "265137e132a68f8bfc0041d9",
+      "first_seen": "2026-12-20T04:51:08+00:00",
+      "first_seen_at": null,
+      "floor": 1,
+      "image_url": "https://prod-images.custojusto.pt/play/516364355-apartamento-t2-em-fanzeres-excelente-estado-de-conservacao-e-zona-tranquila.jpg",
+      "last_change": "2026-12-20T04:51:08+00:00",
+      "last_seen": "2026-12-20T04:51:08+00:00",
+      "latitude": 41.18345390217102,
+      "local_median_price_per_m2": null,
+      "location": "Porto",
+      "longitude": -8.525625956685525,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": 1000.0,
+      "price": 200000.0,
+      "price_history": [
+        {
+          "at": "2026-12-20T04:51:08+00:00",
+          "price": 200000.0
+        }
+      ],
+      "price_per_m2": 2173.91,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": true,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "44976252",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento T2 em Fânzeres Excelente Estado de Conservação e Zona Tranquila",
+      "typology": "T2",
+      "url": "https://www.custojusto.pt/porto/imobiliario/apartamentos/apartamento-t2-em-fanzeres-e-44976252"
+    },
     "custojusto:44977162": {
       "area_m2": 190.0,
       "decision_reasons": [
@@ -17600,6 +17719,64 @@
       "title": "Avenida de Francelos | Gulpilhares | Vila Nova de Gaia",
       "typology": "T5",
       "url": "https://www.custojusto.pt/porto/imobiliario/moradias/avenida-de-francelos-gulpilh-45009482"
+    },
+    "custojusto:45020945": {
+      "area_m2": 209.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "4fbec9bd2ffb15cdf7bd5c84",
+      "first_seen": "2026-12-20T04:51:08+00:00",
+      "first_seen_at": null,
+      "floor": 2013,
+      "image_url": "https://prod-images.custojusto.pt/play/7815435390-moradia-t4-de-luxo-com-piscina-a-400-m-da-praia-de-salgueiros-vila-nova-de-gaia.jpg",
+      "last_change": "2026-12-20T04:51:08+00:00",
+      "last_seen": "2026-12-20T04:51:08+00:00",
+      "latitude": 41.12291876219066,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Famalicão",
+      "longitude": -8.655602660400469,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 980000.0,
+      "price_history": [
+        {
+          "at": "2026-12-20T04:51:08+00:00",
+          "price": 980000.0
+        }
+      ],
+      "price_per_m2": 4689.0,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "45020945",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Moradia T4 de Luxo com Piscina a 400 m da Praia de Salgueiros Vila Nova de Gaia",
+      "typology": "T4",
+      "url": "https://www.custojusto.pt/porto/imobiliario/moradias/moradia-t4-de-luxo-com-piscina-45020945"
     },
     "custojusto:45037114": {
       "area_m2": 96.0,
