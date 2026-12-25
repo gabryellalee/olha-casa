@@ -1277,6 +1277,7 @@
     "4bfcd3a22ee6710a0721f75a": "imovirtual:apartamento-t1-1-terraco-privativo-vila-nova-de-gaia-ID1jfK0",
     "4c064e6cf2f541f86092030c": "imovirtual:andar-moradia-t2-1-para-aluguer-ID1jlaz",
     "4c2408ec7351484eb9efe5c4": "supercasa:2278606",
+    "4c244acee915102535470572": "supercasa:2317685",
     "4c3491598ad757f87527ecc4": "imovirtual:arrendo-apartamento-t3-matosinhos-ID1j05h",
     "4c3975794e0ed4dc9444d103": "supercasa:2312344",
     "4c3b4266bbc427dc18a89502": "imovirtual:excelente-apartamento-t0-novo-com-cozinha-equipada-e-lugar-de-gara-ID1j2rf",
@@ -2048,6 +2049,7 @@
     "7db383d761bc3ee04822c88f": "imovirtual:andar-moradia-t2-esmeriz-ID1jbIx",
     "7dd61fd64027dce0c5c5bc8a": "supercasa:2265173",
     "7df47314dcc4f1b8ee012234": "custojusto:45101583",
+    "7df59730b9320bf36bd17d53": "supercasa:2344377",
     "7df940c4c8335688ef621037": "supercasa:2296126",
     "7dfc3abe52231aa10ad5e08a": "imovirtual:excelente-t1-s-joao-ID1jfxa",
     "7e1191605abd4ef05133cd75": "imovirtual:historic-clerigos-studio-4f-ID1jp1j",
@@ -2144,6 +2146,7 @@
     "835d2386eebcc8387ba2ef42": "supercasa:1611426",
     "8363945f4e01c6f1f7d9bfc9": "imovirtual:aluga-se-casa-t3-em-revinhade-ID1iV48",
     "836c137d0440ea0e9f55131f": "imovirtual:apartamento-t1-1-vila-nova-de-gaia-lugar-garagem-ID1jcTO",
+    "837a1473e0e04c2e72ed3f3a": "supercasa:2013728",
     "8383a8591e5b9e9c904f2568": "imovirtual:arrenda-se-casa-t2-s-feliz-da-marinha-ID1joUX",
     "83a9779e06983e77a298e13b": "imovirtual:estudio-localizado-em-santo-ildefonso-porto-ID1j2NC",
     "83b12f5b7f2a21e926a6d63a": "supercasa:2168778",
@@ -2518,6 +2521,7 @@
     "98da722cf312b6c05b05e5f7": "supercasa:2208822",
     "98e12ef22b4c438aa9514860": "imovirtual:moradia-t3-para-arrendamento-no-senhor-da-pedra-gulpilhares-ID1iXQM",
     "98f06129e11ddf90e4ba1bc3": "imovirtual:t2-para-arrendar-com-garagem-e-arrumos-gaia-ID1iTyd",
+    "9900083a13b73628b129f92e": "olx:JAaSS",
     "991024f82d4b7872ad255c0c": "supercasa:2265876",
     "992149f9c258750bedd13cdf": "custojusto:44963913",
     "9926f1bb30f135f65a15bbe6": "imovirtual:apartamento-para-arrendamento-em-paranhos-excelente-localizacao-ID1jesS",
@@ -3352,6 +3356,7 @@
     "cc9aae7ff46b458d5e67e003": "supercasa:2348278",
     "cc9f2415c3f5c89e4abdb3f7": "supercasa:2310989",
     "cca159282d1c06f9c003d5d1": "custojusto:45529838",
+    "cca6c4c83ba80e9e8dde89ca": "olx:JzXYI",
     "ccbc8be427c4b6201bd20f03": "imovirtual:apartamento-t2-98-m-garagem-sao-cosme-gondomar-ID1iPfF",
     "ccc3a5490b6fa1f9ae266057": "supercasa:2016886",
     "ccd3cb9248a1b2f107e6c7f2": "supercasa:2319357",
@@ -3420,6 +3425,7 @@
     "d05db90b350378c7323f6978": "supercasa:2277222",
     "d06f6ebe72b63ce8d0a01470": "imovirtual:estudio-com-entrada-independente-ID1iNWo",
     "d07cf64909e3eb111cdee1bd": "imovirtual:arrendamento-de-casa-em-gandra-ID1iOak",
+    "d09a2d000cba01c97dd35a78": "supercasa:2333071",
     "d0a51f3df3cef9f83122c20c": "imovirtual:moradia-t3-para-arrendamento-em-anta-guetim-ID1j0Lx",
     "d0bde984ce5884a9dc0253ec": "imovirtual:apartamento-t2-na-rua-dos-caldeireiros-ID1j75T",
     "d0ed5c6136216a0dfe125d4e": "custojusto:45456777",
@@ -176996,6 +177002,64 @@
       "typology": "T2",
       "url": "https://www.olx.pt/d/anuncio/vende-se-ou-arrenda-se-moradia-em-penhalonga-IDJAHQx.html"
     },
+    "olx:JAaSS": {
+      "area_m2": 60.0,
+      "decision_reasons": [
+        "fora da área ou por confirmar (localização insuficiente para confirmar o círculo)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "9900083a13b73628b129f92e",
+      "first_seen": "2026-12-25T21:34:17+00:00",
+      "first_seen_at": null,
+      "floor": null,
+      "image_url": "https://ireland.apollo.olxcdn.com:443/v1/files/lawer6op4mnb3-PT/image",
+      "last_change": "2026-12-25T21:34:17+00:00",
+      "last_seen": "2026-12-25T21:34:17+00:00",
+      "latitude": null,
+      "local_median_price_per_m2": 21.91,
+      "location": "Avintes",
+      "longitude": null,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": null,
+      "previous_price": 550.0,
+      "price": 550.0,
+      "price_history": [
+        {
+          "at": "2026-12-25T21:34:17+00:00",
+          "price": 550.0
+        }
+      ],
+      "price_per_m2": 9.17,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "olx",
+      "source_id": "JAaSS",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Casa t0 para arrendar",
+      "typology": "T0",
+      "url": "https://www.olx.pt/d/anuncio/casa-t0-para-arrendar-IDJAaSS.html"
+    },
     "olx:JAfLS": {
       "area_m2": 25.0,
       "decision_reasons": [
@@ -185944,6 +186008,64 @@
       "typology": "T0",
       "url": "https://www.olx.pt/d/anuncio/estudio-com-entrada-independente-IDJybS0.html"
     },
+    "olx:JzXYI": {
+      "area_m2": 50.0,
+      "decision_reasons": [
+        "fora da área ou por confirmar (localização insuficiente para confirmar o círculo)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "cca6c4c83ba80e9e8dde89ca",
+      "first_seen": "2026-12-25T21:34:17+00:00",
+      "first_seen_at": null,
+      "floor": null,
+      "image_url": "https://ireland.apollo.olxcdn.com:443/v1/files/gliiz3rh22bn-PT/image",
+      "last_change": "2026-12-25T21:34:17+00:00",
+      "last_seen": "2026-12-25T21:34:17+00:00",
+      "latitude": null,
+      "local_median_price_per_m2": 21.91,
+      "location": "Monte Córdova",
+      "longitude": null,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": null,
+      "previous_price": 636.0,
+      "price": 636.0,
+      "price_history": [
+        {
+          "at": "2026-12-25T21:34:17+00:00",
+          "price": 636.0
+        }
+      ],
+      "price_per_m2": 12.72,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "olx",
+      "source_id": "JzXYI",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": 350.0,
+        "deposits": 1,
+        "entry_total": 350.0,
+        "equipped_kitchen": null,
+        "guarantor": true,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": true,
+        "work_contract": null
+      },
+      "title": "Apartamento T0 - Santo Tirso",
+      "typology": "T0",
+      "url": "https://www.olx.pt/d/anuncio/apartamento-t0-santo-tirso-IDJzXYI.html"
+    },
     "supercasa:1028028": {
       "area_m2": 41.0,
       "decision_reasons": [
@@ -193662,6 +193784,65 @@
       "title": "Apartamento T1 na Rua do Vale Formoso",
       "typology": "T1",
       "url": "https://supercasa.pt/arrendamento-apartamento-t1-porto/i2011720"
+    },
+    "supercasa:2013728": {
+      "area_m2": 199.0,
+      "decision_reasons": [
+        "renda acima de 750 €",
+        "fora da área ou por confirmar (coordenadas do anúncio)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "837a1473e0e04c2e72ed3f3a",
+      "first_seen": "2026-12-25T21:34:17+00:00",
+      "first_seen_at": null,
+      "floor": -1,
+      "image_url": "https://imagens.supercasa.pt/Z1280x1024/OAYES/S5/C1890/P27641915/Tphoto/ID3bc8a501-0000-0500-0000-00001672284f.jpg",
+      "last_change": "2026-12-25T21:34:17+00:00",
+      "last_seen": "2026-12-25T21:34:17+00:00",
+      "latitude": 41.08355,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Gaia",
+      "longitude": -8.64311,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 1650.0,
+      "price_history": [
+        {
+          "at": "2026-12-25T21:34:17+00:00",
+          "price": 1650.0
+        }
+      ],
+      "price_per_m2": 8.29,
+      "public_transport_bonus": true,
+      "published_at": "2026-12-25T07:30:00Z",
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "supercasa",
+      "source_id": "2013728",
+      "terms": {
+        "advance_rents": 2,
+        "deposit_amount": null,
+        "deposits": 2,
+        "entry_total": 6600.0,
+        "equipped_kitchen": true,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": 36,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento T3 na Avenida de Francelos, Gulpilhares, Vila Nova de Gaia",
+      "typology": "T3",
+      "url": "https://supercasa.pt/arrendamento-apartamento-t3-vila-nova-de-gaia/i2013728"
     },
     "supercasa:2015799": {
       "area_m2": 214.0,
@@ -239768,6 +239949,64 @@
       "typology": "T1",
       "url": "https://supercasa.pt/arrendamento-apartamento-t1-porto/i2317639"
     },
+    "supercasa:2317685": {
+      "area_m2": 35.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": true,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "4c244acee915102535470572",
+      "first_seen": "2026-12-25T21:34:17+00:00",
+      "first_seen_at": null,
+      "floor": 1,
+      "image_url": "https://imagens.supercasa.pt/Z1280x1024/OAYES/S58/C1493450/P2317685/Tphoto/IDade805a4-6db4-4dfb-adfb-8db586f3a678.jpg",
+      "last_change": "2026-12-25T21:34:17+00:00",
+      "last_seen": "2026-12-25T21:34:17+00:00",
+      "latitude": 41.159,
+      "local_median_price_per_m2": 16.0,
+      "location": "Porto",
+      "longitude": -8.63473,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": null,
+      "previous_price": 950.0,
+      "price": 900.0,
+      "price_history": [
+        {
+          "at": "2026-12-25T21:34:17+00:00",
+          "price": 900.0
+        }
+      ],
+      "price_per_m2": 25.71,
+      "public_transport_bonus": false,
+      "published_at": "2026-12-25T07:30:00Z",
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "supercasa",
+      "source_id": "2317685",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": true,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento T1 na Avenida da Boavista, Ramalde, Porto",
+      "typology": "T1",
+      "url": "https://supercasa.pt/arrendamento-apartamento-t1-porto/i2317685"
+    },
     "supercasa:2317777": {
       "area_m2": 45.0,
       "decision_reasons": [
@@ -245453,6 +245692,65 @@
       "typology": "T2",
       "url": "https://supercasa.pt/arrendamento-moradia-t2-maia/i2332950"
     },
+    "supercasa:2333071": {
+      "area_m2": 140.0,
+      "decision_reasons": [
+        "renda acima de 750 €",
+        "fora da área ou por confirmar (coordenadas do anúncio)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "d09a2d000cba01c97dd35a78",
+      "first_seen": "2026-12-25T21:34:17+00:00",
+      "first_seen_at": null,
+      "floor": 1,
+      "image_url": "https://imagens.supercasa.pt/Z1280x1024/OAYES/S5/C4164/P31346342/Tphoto/IDa64ede01-0000-0500-0000-00001ac4a26b.jpg",
+      "last_change": "2026-12-25T21:34:17+00:00",
+      "last_seen": "2026-12-25T21:34:17+00:00",
+      "latitude": 41.0817737161,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Gaia",
+      "longitude": -8.6457914761,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": 1750.0,
+      "price": 1700.0,
+      "price_history": [
+        {
+          "at": "2026-12-25T21:34:17+00:00",
+          "price": 1700.0
+        }
+      ],
+      "price_per_m2": 12.14,
+      "public_transport_bonus": false,
+      "published_at": "2026-12-25T07:30:00Z",
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "supercasa",
+      "source_id": "2333071",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento T3 em Gulpilhares, Vila Nova de Gaia",
+      "typology": "T3",
+      "url": "https://supercasa.pt/arrendamento-apartamento-t3-vila-nova-de-gaia/i2333071"
+    },
     "supercasa:2333099": {
       "area_m2": 113.0,
       "decision_reasons": [
@@ -246764,6 +247062,65 @@
       "title": "Apartamento T3 em São Vicente, Braga",
       "typology": "T3",
       "url": "https://supercasa.pt/arrendamento-apartamento-t3-braga/i2342907"
+    },
+    "supercasa:2344377": {
+      "area_m2": 98.0,
+      "decision_reasons": [
+        "renda acima de 750 €",
+        "fora da área ou por confirmar (coordenadas do anúncio)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": true,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "7df59730b9320bf36bd17d53",
+      "first_seen": "2026-12-25T21:34:17+00:00",
+      "first_seen_at": null,
+      "floor": 95,
+      "image_url": "https://imagens.supercasa.pt/Z1280x1024/OAYES/S5/C4340/P2193431/Tphoto/ID17782100-0000-0500-0000-00001afcecc0.jpg",
+      "last_change": "2026-12-25T21:34:17+00:00",
+      "last_seen": "2026-12-25T21:34:17+00:00",
+      "latitude": 41.4367867,
+      "local_median_price_per_m2": null,
+      "location": null,
+      "longitude": -8.310738,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": 2000.0,
+      "price": 800.0,
+      "price_history": [
+        {
+          "at": "2026-12-25T21:34:17+00:00",
+          "price": 800.0
+        }
+      ],
+      "price_per_m2": 8.16,
+      "public_transport_bonus": true,
+      "published_at": "2026-12-25T07:30:00Z",
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "supercasa",
+      "source_id": "2344377",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": 1,
+        "entry_total": 800.0,
+        "equipped_kitchen": null,
+        "guarantor": true,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": true,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento T2 em Creixomil, Guimarães",
+      "typology": "T2",
+      "url": "https://supercasa.pt/arrendamento-apartamento-t2-guimaraes/i2344377"
     },
     "supercasa:2345238": {
       "area_m2": 169.0,
