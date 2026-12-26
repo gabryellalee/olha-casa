@@ -629,6 +629,7 @@
     "250d70388f4aa134e54d5d33": "supercasa:2250232",
     "2535b2bd7cbfcd8bcc8131a3": "supercasa:2104512",
     "254416802d1764cf6fb36a78": "imovirtual:apartamento-t3-hospital-sjoao-ID1iZtX",
+    "256dbbbc58d3dea6c57f7ca7": "imovirtual:arrendo-moradia-t1-renovada-com-patio-privativo-leca-do-balio-ID1jqlT",
     "2581701d5afc3dab7da71bae": "imovirtual:apartamento-t2-mobilado-e-equipado-matosinhos-sul-ID1jb4Z",
     "25a13e662ca1e770de75c349": "custojusto:45235557",
     "25afd1599f39a39564685417": "supercasa:2302865",
@@ -2835,6 +2836,7 @@
     "ad7f15fa289c6423992acd91": "imovirtual:andar-moradia-t3-arrendamento-em-rio-tinto-gondomar-ID1iPvN",
     "ad9c7e030707c1f9f567f3de": "imovirtual:moradia-junto-ao-corte-ingles-em-v-n-gaiamo-ID1j7qt",
     "ada3c35ff5aeab7d09393229": "imovirtual:t3-renovado-2-varandas-cozinha-equipada-sao-mamede-de-infesta-ID1iQfI",
+    "adb0794231adb71902fd5627": "imovirtual:t1-em-frente-a-praia-da-madalena-gaia-ID1jqnU",
     "adbaa60c01388e389c1c7a39": "imovirtual:apartamento-t1-1-vila-nova-famalicao-ID1jmiv",
     "addafc28565fa3a1ee521375": "imovirtual:apartamento-com-garagem-e-varanda-polo-universitario-ID1iXbz",
     "adde6c11be6d94b8994131d1": "supercasa:2260130",
@@ -3080,6 +3082,7 @@
     "bb4e19f0f7249cc5b97b7e1e": "imovirtual:t0-mobilado-e-equipado-ID1iU6n",
     "bb7d02caff0d460c09ec6c17": "imovirtual:espetacular-t1-castelo-maia-centro-ID1j2Ch",
     "bb7d44cde290cc346702d000": "imovirtual:casa-para-alojamento-temporario-para-professores-alunos-ID1iOe3",
+    "bb8526006ab3ede0dbd2d778": "custojusto:45477067",
     "bb9163e9e2b7a508806e5e36": "supercasa:2237151",
     "bb921c48556279acaef1ff62": "supercasa:2290777",
     "bbab9df680091ca0dd3f75f1": "imovirtual:apartamento-t3-1-mobilado-no-centro-de-famalicao-ID1jkUu",
@@ -3645,6 +3648,7 @@
     "dcc4ab737a697b56260e3325": "supercasa:2116509",
     "dccc678ec63d8d7687c923ac": "custojusto:45514803",
     "dcda54c1b93bf4cad94359dc": "imovirtual:andar-moradia-em-francelos-rua-das-ameixoeiras-ID1iXd6",
+    "dcdd403f743748818bef63c6": "olx:JM28N",
     "dcf023a0406b91237e97585b": "supercasa:2208822",
     "dd070d2afa3184c7ab058464": "supercasa:2279962",
     "dd2232ea2488066caf30bddc": "olx:JKxwi",
@@ -4044,7 +4048,7 @@
     "f428a059181a28b51acaa0f0": "custojusto:45419544",
     "f42ec2c72a3ccadb636ce292": "supercasa:2323320",
     "f43d243f7ac1600940eb27cf": "olx:JG29A",
-    "f4416aa77fe1e16146e348d3": "custojusto:45348364",
+    "f4416aa77fe1e16146e348d3": "custojusto:45348367",
     "f45fba0d06744cd8ffdc33bd": "custojusto:43033789",
     "f4684fc0e5b8078c427ad925": "supercasa:2285690",
     "f46f2dfb16eac7e1df85b1d0": "imovirtual:apartamento-t3-gondomar-porto-ID1iUQp",
@@ -27639,6 +27643,65 @@
       "typology": "T3",
       "url": "https://www.custojusto.pt/porto/imobiliario/apartamentos/apartamento-t3-novo-com-varand-45348365"
     },
+    "custojusto:45348367": {
+      "area_m2": 108.0,
+      "decision_reasons": [
+        "renda acima de 750 €",
+        "fora da área ou por confirmar (coordenadas do anúncio)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "f4416aa77fe1e16146e348d3",
+      "first_seen": "2026-12-26T19:42:00+00:00",
+      "first_seen_at": null,
+      "floor": 10,
+      "image_url": "https://prod-images.custojusto.pt/play/1029663344-apartamento-t3-novo-com-varanda-e-garagem-na-povoa-de-varzim.jpg",
+      "last_change": "2026-12-26T19:42:00+00:00",
+      "last_seen": "2026-12-26T19:42:00+00:00",
+      "latitude": 41.384931074173444,
+      "local_median_price_per_m2": null,
+      "location": "Póvoa De Varzim",
+      "longitude": -8.750010332599318,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": 390000.0,
+      "price": 385000.0,
+      "price_history": [
+        {
+          "at": "2026-12-26T19:42:00+00:00",
+          "price": 385000.0
+        }
+      ],
+      "price_per_m2": 3564.81,
+      "public_transport_bonus": true,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "45348367",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento T3 novo com varanda e garagem na Póvoa de Varzim.",
+      "typology": "T3",
+      "url": "https://www.custojusto.pt/porto/imobiliario/apartamentos/apartamento-t3-novo-com-varand-45348367"
+    },
     "custojusto:45348373": {
       "area_m2": 132.0,
       "decision_reasons": [
@@ -35076,6 +35139,64 @@
       "title": "Loft para a 200m da Praça dos Poveiros com licença para AL",
       "typology": "T1",
       "url": "https://www.custojusto.pt/porto/imobiliario/apartamentos/loft-para-a-200m-da-praca-dos--45477043"
+    },
+    "custojusto:45477067": {
+      "area_m2": 236.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "bb8526006ab3ede0dbd2d778",
+      "first_seen": "2026-12-26T19:42:00+00:00",
+      "first_seen_at": null,
+      "floor": 0,
+      "image_url": "https://prod-images.custojusto.pt/play/5560670193-moradia-na-rua-brito-capelo-zona-pedonal-de-matosinhos-a-5-min-a-pe-da-praia-e-metro-a-porta.jpg",
+      "last_change": "2026-12-26T19:42:00+00:00",
+      "last_seen": "2026-12-26T19:42:00+00:00",
+      "latitude": 41.179023139402894,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Gaia",
+      "longitude": -8.691415420504109,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 620000.0,
+      "price_history": [
+        {
+          "at": "2026-12-26T19:42:00+00:00",
+          "price": 620000.0
+        }
+      ],
+      "price_per_m2": 2627.12,
+      "public_transport_bonus": true,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "45477067",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Moradia na Rua Brito Capelo, zona pedonal de Matosinhos, a 5 min a pé da Praia e Metro à porta",
+      "typology": "T5",
+      "url": "https://www.custojusto.pt/porto/imobiliario/moradias/moradia-na-rua-brito-capelo-z-45477067"
     },
     "custojusto:45477270": {
       "area_m2": 545.0,
@@ -110022,6 +110143,66 @@
       "typology": "T4",
       "url": "https://www.imovirtual.com/pt/anuncio/arrendo-habitacao-t4-ID1je2D"
     },
+    "imovirtual:arrendo-moradia-t1-renovada-com-patio-privativo-leca-do-balio-ID1jqlT": {
+      "area_m2": 30.0,
+      "decision_reasons": [
+        "renda até 650 €",
+        "ligação muito rápida ao ISCAP",
+        "transportes públicos mencionados"
+      ],
+      "drive_estimate_kind": "rota rodoviária com margem de hora de ponta",
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "256dbbbc58d3dea6c57f7ca7",
+      "first_seen": "2026-12-26T19:42:00+00:00",
+      "first_seen_at": null,
+      "floor": 26,
+      "image_url": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNicHViaDhzMXpkaC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.FDW8nVQTGxmOUNa262HYjD0jEedcRnj0E03qjZjRmgE/image;s=2048x1536;q=80",
+      "last_change": "2026-12-26T19:42:00+00:00",
+      "last_seen": "2026-12-26T19:42:00+00:00",
+      "latitude": 41.19477,
+      "local_median_price_per_m2": 16.02,
+      "location": "Travessa Correia Garção, Custóias, Porto",
+      "longitude": -8.64321,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": 13,
+      "previous_price": null,
+      "price": 550.0,
+      "price_history": [
+        {
+          "at": "2026-12-26T19:42:00+00:00",
+          "price": 550.0
+        }
+      ],
+      "price_per_m2": 18.33,
+      "public_transport_bonus": true,
+      "published_at": "2026-12-26T15:40:18Z",
+      "quiet": null,
+      "recommended": true,
+      "score": 5.5,
+      "source": "imovirtual",
+      "source_id": "arrendo-moradia-t1-renovada-com-patio-privativo-leca-do-balio-ID1jqlT",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Arrendo moradia T1 renovada com pátio privativo - Leça do Balio",
+      "typology": "T1",
+      "url": "https://www.imovirtual.com/pt/anuncio/arrendo-moradia-t1-renovada-com-patio-privativo-leca-do-balio-ID1jqlT"
+    },
     "imovirtual:arrendo-moradia-t1-renovada-e-moderna-ID1jc87": {
       "area_m2": 50.0,
       "decision_reasons": [
@@ -154545,6 +154726,64 @@
       "typology": "T1",
       "url": "https://www.imovirtual.com/pt/anuncio/t1-em-condominio-fechado-ID1iSha"
     },
+    "imovirtual:t1-em-frente-a-praia-da-madalena-gaia-ID1jqnU": {
+      "area_m2": 80.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "adb0794231adb71902fd5627",
+      "first_seen": "2026-12-26T19:42:00+00:00",
+      "first_seen_at": null,
+      "floor": 26,
+      "image_url": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijg5NjR2c2Voa3hkMzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9CAhzeZrusBdBf-O4VRE5dX4_WSf_mWuWkKT8t8pnfU/image;s=2048x1536;q=80",
+      "last_change": "2026-12-26T19:42:00+00:00",
+      "last_seen": "2026-12-26T19:42:00+00:00",
+      "latitude": 41.18894,
+      "local_median_price_per_m2": 16.02,
+      "location": "4465-001, São Mamede de Infesta, Porto",
+      "longitude": -8.63036,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 920.0,
+      "price_history": [
+        {
+          "at": "2026-12-26T19:42:00+00:00",
+          "price": 920.0
+        }
+      ],
+      "price_per_m2": 11.5,
+      "public_transport_bonus": false,
+      "published_at": "2026-12-26T18:24:53Z",
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "imovirtual",
+      "source_id": "t1-em-frente-a-praia-da-madalena-gaia-ID1jqnU",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": 1,
+        "entry_total": 920.0,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "T1 em frente á Praia da Madalena -Gaia",
+      "typology": "T1",
+      "url": "https://www.imovirtual.com/pt/anuncio/t1-em-frente-a-praia-da-madalena-gaia-ID1jqnU"
+    },
     "imovirtual:t1-em-leca-da-palmeira-ID1iMVR": {
       "area_m2": 36.0,
       "decision_reasons": [
@@ -186014,6 +186253,64 @@
       "title": "Alugo casa perto de penafiel",
       "typology": "T2",
       "url": "https://www.olx.pt/d/anuncio/alugo-casa-perto-de-penafiel-IDJM1RS.html"
+    },
+    "olx:JM28N": {
+      "area_m2": 30.0,
+      "decision_reasons": [
+        "fora da área ou por confirmar (localização insuficiente para confirmar o círculo)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "dcdd403f743748818bef63c6",
+      "first_seen": "2026-12-26T19:42:00+00:00",
+      "first_seen_at": null,
+      "floor": null,
+      "image_url": "https://ireland.apollo.olxcdn.com:443/v1/files/4ek2lujndwxf-PT/image",
+      "last_change": "2026-12-26T19:42:00+00:00",
+      "last_seen": "2026-12-26T19:42:00+00:00",
+      "latitude": null,
+      "local_median_price_per_m2": 16.02,
+      "location": "Custóias, Leça Do Balio E Guifões",
+      "longitude": null,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 550.0,
+      "price_history": [
+        {
+          "at": "2026-12-26T19:42:00+00:00",
+          "price": 550.0
+        }
+      ],
+      "price_per_m2": 18.33,
+      "public_transport_bonus": true,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "olx",
+      "source_id": "JM28N",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Arrendo moradia T1 renovada com pátio privativo - Leça do Balio",
+      "typology": "T1",
+      "url": "https://www.olx.pt/d/anuncio/arrendo-moradia-t1-renovada-com-ptio-privativo-lea-do-balio-IDJM28N.html"
     },
     "olx:Jc7Xq": {
       "area_m2": 107.0,
