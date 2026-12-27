@@ -512,6 +512,7 @@
     "1e59941566dbb7b2028783e3": "custojusto:45201757",
     "1e8376dc71d0fea974269db1": "olx:JKxv2",
     "1e9d24fb270a194a605256a9": "olx:JLw4a",
+    "1e9f34860dbb52dc13a7fd90": "custojusto:44953602",
     "1eaff8d650cd7bb8bc118355": "imovirtual:apartamento-t0-mobilado-polo-universitario-do-porto-ID1jcyt",
     "1ecd20bcd3f99d14d9c86c71": "imovirtual:arenda-moradia-in-grilo-baiao-porto-ID1jgTC",
     "1ee0a524b3f4144007de22f9": "imovirtual:t1-com-garagem-box-na-maia-ID1iTrI",
@@ -1097,6 +1098,7 @@
     "3fd9641ada371e129a13f6d3": "custojusto:45230877",
     "3fe9d62e34c356ad05142152": "supercasa:1872154",
     "40003607bdd2566918249736": "supercasa:2256620",
+    "400f9d1ce759152dcfde1aae": "olx:JK7Wm",
     "4025584856781cabcc58d065": "supercasa:2214911",
     "403ccf7ea29c9fc7977d6851": "imovirtual:400-t1-1-para-alugar-em-loures-ID1iRHm",
     "404a0c318e1c4bac85edd9f4": "supercasa:2312222",
@@ -2175,6 +2177,7 @@
     "835d2386eebcc8387ba2ef42": "supercasa:1611426",
     "8363945f4e01c6f1f7d9bfc9": "imovirtual:aluga-se-casa-t3-em-revinhade-ID1iV48",
     "836c137d0440ea0e9f55131f": "imovirtual:apartamento-t1-1-vila-nova-de-gaia-lugar-garagem-ID1jcTO",
+    "8377e8a6e813815f8ff8eb5b": "imovirtual:arrendo-moradia-em-areia-mobilada-ID1jqsQ",
     "837a1473e0e04c2e72ed3f3a": "supercasa:2013728",
     "8383a8591e5b9e9c904f2568": "imovirtual:arrenda-se-casa-t2-s-feliz-da-marinha-ID1joUX",
     "83a9779e06983e77a298e13b": "imovirtual:estudio-localizado-em-santo-ildefonso-porto-ID1j2NC",
@@ -3685,6 +3688,7 @@
     "dd26c5099cb4ff818c921974": "imovirtual:moradia-t3-com-jardim-e-garagem-em-sao-felix-da-marinha-ID1jjwc",
     "dd2c4d37c153c2dad028f7f4": "imovirtual:trespasse-para-arrendamento-ID1j303",
     "dd3714bb56a7e1f8eed8d8a6": "imovirtual:palacete-t6-com-4-pisos-e-tres-frentes-no-centro-do-porto-ID1iWA6",
+    "dd4c3b2b0d82aef936146473": "custojusto:45152186",
     "dd626cdcf97ffa97a77af3a9": "imovirtual:arrenda-se-casa-estudio-t0-c-terraco-privativo-canelas-vn-gaia-ID1jgSX",
     "dd757707e990bde56950d161": "supercasa:1393953",
     "dd7ccbb380c19e02d1210220": "supercasa:1882401",
@@ -16734,6 +16738,64 @@
       "typology": "T3",
       "url": "https://www.custojusto.pt/porto/imobiliario/apartamentos/t3-c-terraco-44953311"
     },
+    "custojusto:44953602": {
+      "area_m2": 60.0,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "1e9f34860dbb52dc13a7fd90",
+      "first_seen": "2026-12-27T21:26:34+00:00",
+      "first_seen_at": null,
+      "floor": 2,
+      "image_url": "https://prod-images.custojusto.pt/play/8256009535-apartamento-t2-vila-nova-de-famalicao.jpg",
+      "last_change": "2026-12-27T21:26:34+00:00",
+      "last_seen": "2026-12-27T21:26:34+00:00",
+      "latitude": 41.397498935304576,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Famalicão",
+      "longitude": -8.521924148020224,
+      "natural_light": true,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": 880.0,
+      "price": 291390.0,
+      "price_history": [
+        {
+          "at": "2026-12-27T21:26:34+00:00",
+          "price": 291390.0
+        }
+      ],
+      "price_per_m2": 4856.5,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "44953602",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": true,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Apartamento t2 - vila nova de famalicão",
+      "typology": "T2",
+      "url": "https://www.custojusto.pt/braga/imobiliario/apartamentos/apartamento-t2-vila-nova-de--44953602"
+    },
     "custojusto:44953763": {
       "area_m2": 110.0,
       "decision_reasons": [
@@ -22239,6 +22301,64 @@
       "title": "Moradia Em Banda T3 Como Nova Em Gualtar",
       "typology": "T3",
       "url": "https://www.custojusto.pt/braga/imobiliario/moradias/moradia-em-banda-t3-como-nova--45149730"
+    },
+    "custojusto:45152186": {
+      "area_m2": 214.8,
+      "decision_reasons": [
+        "renda acima de 750 €"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": true,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "dd4c3b2b0d82aef936146473",
+      "first_seen": "2026-12-27T21:26:34+00:00",
+      "first_seen_at": null,
+      "floor": -1,
+      "image_url": "https://prod-images.custojusto.pt/play/8762410123-de-apartamento-t4-com-dois-lugares-de-garagem-e-arrumos-entrada-dos-carvalhos-gaia.jpg",
+      "last_change": "2026-12-27T21:26:34+00:00",
+      "last_seen": "2026-12-27T21:26:34+00:00",
+      "latitude": 41.06971439318756,
+      "local_median_price_per_m2": null,
+      "location": "Vila Nova De Famalicão",
+      "longitude": -8.575835058633716,
+      "natural_light": true,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 450000.0,
+      "price_history": [
+        {
+          "at": "2026-12-27T21:26:34+00:00",
+          "price": 450000.0
+        }
+      ],
+      "price_per_m2": 2094.97,
+      "public_transport_bonus": true,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "custojusto",
+      "source_id": "45152186",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "de apartamento T4 com dois lugares de garagem e arrumos entrada dos Carvalhos Gaia",
+      "typology": "T4",
+      "url": "https://www.custojusto.pt/porto/imobiliario/apartamentos/de-apartamento-t4-com-dois-lug-45152186"
     },
     "custojusto:45152203": {
       "area_m2": 115.0,
@@ -110999,6 +111119,65 @@
       "typology": "T4",
       "url": "https://www.imovirtual.com/pt/anuncio/arrendo-habitacao-t4-ID1je2D"
     },
+    "imovirtual:arrendo-moradia-em-areia-mobilada-ID1jqsQ": {
+      "area_m2": 350.0,
+      "decision_reasons": [
+        "renda acima de 750 €",
+        "fora da área ou por confirmar (coordenadas do anúncio)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "republication",
+      "fiber": null,
+      "fingerprint": "8377e8a6e813815f8ff8eb5b",
+      "first_seen": "2026-12-27T21:26:34+00:00",
+      "first_seen_at": null,
+      "floor": 2027,
+      "image_url": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNoeWZvOGYyZ3B6OTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NWWNao8AhcRJob3c__HQKNpzd7xvJ1wez4lipbOcrpQ/image;s=2048x1536;q=80",
+      "last_change": "2026-12-27T21:26:34+00:00",
+      "last_seen": "2026-12-27T21:26:34+00:00",
+      "latitude": 41.339,
+      "local_median_price_per_m2": null,
+      "location": "Sem Nome, Árvore, Porto",
+      "longitude": -8.72014,
+      "natural_light": null,
+      "parking": true,
+      "peak_drive_minutes": null,
+      "previous_price": 1500.0,
+      "price": 2300.0,
+      "price_history": [
+        {
+          "at": "2026-12-27T21:26:34+00:00",
+          "price": 2300.0
+        }
+      ],
+      "price_per_m2": 6.57,
+      "public_transport_bonus": false,
+      "published_at": "2026-12-27T17:27:00Z",
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "imovirtual",
+      "source_id": "arrendo-moradia-em-areia-mobilada-ID1jqsQ",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": null,
+        "entry_total": null,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": null,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Arrendo moradia em Areia mobilada",
+      "typology": "T3",
+      "url": "https://www.imovirtual.com/pt/anuncio/arrendo-moradia-em-areia-mobilada-ID1jqsQ"
+    },
     "imovirtual:arrendo-moradia-t1-renovada-com-patio-privativo-leca-do-balio-ID1jqlT": {
       "area_m2": 30.0,
       "decision_reasons": [
@@ -184472,6 +184651,66 @@
       "title": "Estúdio T-0 NOVO Mobilado Penafiel",
       "typology": "T0",
       "url": "https://www.olx.pt/d/anuncio/estdio-t-0-novo-mobilado-penafiel-IDJK10B.html"
+    },
+    "olx:JK7Wm": {
+      "area_m2": 40.0,
+      "decision_reasons": [
+        "fora da área ou por confirmar (localização insuficiente para confirmar o círculo)"
+      ],
+      "drive_estimate_kind": null,
+      "elevator": null,
+      "event": "new",
+      "fiber": null,
+      "fingerprint": "400f9d1ce759152dcfde1aae",
+      "first_seen": "2026-12-27T21:26:34+00:00",
+      "first_seen_at": null,
+      "floor": 0,
+      "image_url": "https://ireland.apollo.olxcdn.com:443/v1/files/i100ykhi8xu9-PT/image",
+      "last_change": "2026-12-27T21:26:34+00:00",
+      "last_seen": "2026-12-27T21:26:34+00:00",
+      "latitude": null,
+      "local_median_price_per_m2": 21.91,
+      "location": "Creixomil",
+      "longitude": null,
+      "natural_light": null,
+      "parking": null,
+      "peak_drive_minutes": null,
+      "previous_price": null,
+      "price": 420.0,
+      "price_history": [
+        {
+          "at": "2026-12-27T21:26:34+00:00",
+          "price": 420.0
+        }
+      ],
+      "price_per_m2": 10.5,
+      "public_transport_bonus": false,
+      "published_at": null,
+      "quiet": null,
+      "recommended": false,
+      "score": 0.0,
+      "source": "olx",
+      "source_id": "JK7Wm",
+      "terms": {
+        "advance_rents": null,
+        "deposit_amount": null,
+        "deposits": 1,
+        "entry_total": 420.0,
+        "equipped_kitchen": null,
+        "guarantor": null,
+        "included_expenses": [
+          "água"
+        ],
+        "minimum_contract_months": null,
+        "other_documents": [],
+        "payslips": true,
+        "pets_allowed": null,
+        "tax_return": null,
+        "work_contract": null
+      },
+      "title": "Casa T0 dúplex para alugar",
+      "typology": "T0",
+      "url": "https://www.olx.pt/d/anuncio/casa-t0-dplex-para-alugar-IDJK7Wm.html"
     },
     "olx:JKERn": {
       "area_m2": 60.0,
